@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Leonardo Righeto portfólio</title>
-<meta name="claude:search" content="Portfólio objetivo de um desenvolvedor back-end Java em busca de vaga júnior ou estágio remoto. Mostra o resumo profissional, um projeto de microsserviços com diagrama interativo e simulação do fluxo, as habilidades com onde cada uma foi usada, a formação e o contato. Visual escuro de editor de código com destaque laranja.">
+<meta name="claude:search" content="Portfólio objetivo de um desenvolvedor back-end Java em busca de vaga júnior ou estágio remoto. Mostra o resumo profissional, os projetos, cada um com diagrama interativo e simulação do fluxo, as habilidades com onde cada uma foi usada, a formação e o contato. Visual escuro de editor de código com destaque laranja.">
 <meta name="description" content="Leonardo Righeto, Desenvolvedor Back-End Java. Busca vaga júnior ou estágio, 100% remoto. Java 21, Spring Boot, APIs REST e microsserviços.">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,7 +21,7 @@
       <b>leorigheto<i>.dev</i></b>
     </a>
     <ul>
-      <li><a href="#projeto">Projeto</a></li>
+      <li><a href="#projeto">Projetos</a></li>
       <li><a href="#habilidades">Habilidades</a></li>
       <li><a href="#formacao">Formação</a></li>
       <li><a class="btn pri sm" href="#contato">Contato</a></li>
@@ -53,68 +53,13 @@
       </div>
     </div>
 
-    <figure class="arch" aria-label="Arquitetura do projeto Agendador de Tarefas">
+    <figure class="arch" id="viewer" aria-label="Diagrama do projeto">
       <div class="arch-top">
-        <strong>Projeto principal: Agendador de Tarefas</strong>
+        <strong id="vTitle">Projeto principal</strong>
         <button class="sim" id="simBtn" type="button"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5l9 5.5-9 5.5z" fill="currentColor"/></svg>Ver o fluxo funcionando</button>
       </div>
-      <svg id="diagram" viewBox="0 0 640 400" role="group" aria-label="Diagrama de microsserviços">
-        <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#30363d"/></marker></defs>
-        <path id="e-cb" class="wire" d="M120 70 H230" marker-end="url(#ar)"/>
-        <path id="e-bu" class="wire" d="M300 104 V150 H140 V196" marker-end="url(#ar)"/>
-        <path id="e-bt" class="wire" d="M320 104 V196" marker-end="url(#ar)"/>
-        <path id="e-bn" class="wire" d="M340 104 V150 H500 V196" marker-end="url(#ar)"/>
-        <path id="e-tu" class="wire" d="M240 231 H223" marker-end="url(#ar)" stroke-dasharray="4 4"/>
-        <path id="e-up" class="wire" d="M140 264 V312" marker-end="url(#ar)"/>
-        <path id="e-tm" class="wire" d="M320 264 V312" marker-end="url(#ar)"/>
-        <path id="e-nm" class="wire" d="M500 264 V314" marker-end="url(#ar)"/>
-        <text class="lbl" x="134" y="62">HTTP + JWT</text>
-        <text class="lbl" x="352" y="142">OpenFeign</text>
-
-        <g class="node" data-id="cliente" tabindex="0" role="button" aria-label="Cliente">
-          <rect class="box" x="16" y="40" width="104" height="60" rx="14"/>
-          <circle class="ic" cx="40" cy="64" r="6"/><path class="ic" d="M30 82c2-7 18-7 20 0"/>
-          <text class="t" x="58" y="68">Cliente</text>
-          <text class="s" x="58" y="85">Swagger</text>
-        </g>
-        <g class="node" data-id="bff" tabindex="0" role="button" aria-label="BFF">
-          <rect class="box" x="232" y="36" width="176" height="68" rx="14"/>
-          <text class="t" x="250" y="64">BFF</text>
-          <text class="s" x="250" y="84">:8083 · porta de entrada</text>
-          <circle cx="384" cy="62" r="12" fill="#24170d"/><path d="M384 55v7l5 3" stroke="#F97316" stroke-width="2" fill="none" stroke-linecap="round"/>
-        </g>
-        <g class="node" data-id="usuario" tabindex="0" role="button" aria-label="Usuário">
-          <rect class="box" x="60" y="198" width="160" height="66" rx="14"/>
-          <text class="t" x="78" y="226">Usuário</text>
-          <text class="s" x="78" y="246">:8080 · login JWT</text>
-        </g>
-        <g class="node" data-id="tarefas" tabindex="0" role="button" aria-label="Agendador de Tarefas">
-          <rect class="box" x="240" y="198" width="160" height="66" rx="14"/>
-          <text class="t" x="258" y="226">Tarefas</text>
-          <text class="s" x="258" y="246">:8081 · CRUD + status</text>
-        </g>
-        <g class="node" data-id="notificacao" tabindex="0" role="button" aria-label="Notificação">
-          <rect class="box" x="420" y="198" width="160" height="66" rx="14"/>
-          <text class="t" x="438" y="226">Notificação</text>
-          <text class="s" x="438" y="246">:8082 · e-mail</text>
-        </g>
-        <g class="node" data-id="postgres" tabindex="0" role="button" aria-label="PostgreSQL">
-          <path class="box" d="M82 322v34c0 6 26 10 58 10s58-4 58-10v-34"/>
-          <ellipse class="box" cx="140" cy="322" rx="58" ry="10"/>
-          <text class="t" x="140" y="354" text-anchor="middle" style="font-size:13px">PostgreSQL</text>
-        </g>
-        <g class="node" data-id="mongo" tabindex="0" role="button" aria-label="MongoDB">
-          <path class="box" d="M262 322v34c0 6 26 10 58 10s58-4 58-10v-34"/>
-          <ellipse class="box" cx="320" cy="322" rx="58" ry="10"/>
-          <text class="t" x="320" y="354" text-anchor="middle" style="font-size:13px">MongoDB</text>
-        </g>
-        <g class="node" data-id="smtp" tabindex="0" role="button" aria-label="Caixa de e-mail">
-          <rect class="box" x="452" y="316" width="96" height="56" rx="8"/>
-          <path class="ic" d="M452 324l48 26 48-26"/>
-          <text class="t" x="500" y="392" text-anchor="middle" style="font-size:13px">Inbox</text>
-        </g>
-        <circle id="pkt" r="6" cx="-20" cy="-20"/>
-      </svg>
+      <div class="ptabs" id="heroTabs" aria-label="Escolher projeto" hidden></div>
+      <svg id="diagram" viewBox="0 0 640 400" role="group" aria-label="Diagrama do projeto"></svg>
       <div class="term">
         <header><i></i><i></i><i></i><span id="ptitle">detalhes</span></header>
         <div id="out" aria-live="polite"></div>
@@ -125,30 +70,21 @@
 
 <section class="band alt" id="projeto">
   <div class="wrap">
+    <div class="ptabs" id="projTabs" aria-label="Escolher projeto" hidden></div>
     <div class="head">
-      <h2>Agendador de Tarefas</h2>
-      <p>Sistema em microsserviços em que o usuário cadastra tarefas e recebe um lembrete por e-mail antes do horário. Desenvolvi os 4 serviços do zero.</p>
+      <h2 id="pNome">Projeto</h2>
+      <p id="pResumo"></p>
     </div>
 
-    <div class="facts">
-      <div><b>4</b><span>microsserviços</span></div>
-      <div><b>31</b><span>endpoints REST</span></div>
-      <div><b>2</b><span>bancos: PostgreSQL e MongoDB</span></div>
-      <div><b>JWT</b><span>autenticação entre serviços</span></div>
-    </div>
+    <div class="facts" id="facts"></div>
 
     <div class="split">
       <div>
         <h3 class="sub">O que eu fiz</h3>
-        <ul class="list">
-          <li><b>API de usuários</b> com cadastro, login, Spring Security, senhas em BCrypt e emissão de token JWT.</li>
-          <li><b>API de tarefas</b> no MongoDB, que valida o token consultando o serviço de usuários via OpenFeign.</li>
-          <li><b>Serviço de notificação</b> que envia e-mails em HTML com Thymeleaf e Spring Mail.</li>
-          <li><b>BFF</b> como porta de entrada única, documentado com Swagger, e um agendamento com <code>@Scheduled</code> que dispara os lembretes a cada 5 minutos.</li>
-          <li><b>Docker Compose</b> para subir os serviços e os bancos, e <b>GitHub Actions</b> rodando o build a cada Pull Request.</li>
-        </ul>
+        <ul class="list" id="fiz"></ul>
+        <button class="btn pactions" id="runHere" type="button">Ver o fluxo funcionando</button>
       </div>
-      <div>
+      <div id="proofBox">
         <h3 class="sub">O que isso mostra para o seu time</h3>
         <ul class="proof" id="proof"></ul>
       </div>
@@ -207,6 +143,7 @@
   <span>Leonardo Righeto · Desenvolvedor Back-End Java</span>
 </footer>
 
+<script src="js/projetos.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>

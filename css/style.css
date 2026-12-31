@@ -90,7 +90,7 @@ nav ul a:hover{color:var(--ink);background:var(--card)}
 #out p{font:15px/1.55 Inter,sans-serif;color:var(--mute);margin:6px 0 8px}
 #out .goto{color:var(--or);font:700 15px Inter,sans-serif}
 .m{font-weight:700}.GET{color:var(--bl)}.POST{color:var(--gr)}.PATCH{color:var(--or)}
-.ok{color:var(--gr)}.dim{color:#6e7681}.or{color:var(--or)}
+.ok{color:var(--gr)}.err{color:var(--rd)}.PUT{color:var(--bl)}.DELETE{color:var(--or)}.dim{color:#6e7681}.or{color:var(--or)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0}
 .tags li{font:500 13px Inter,sans-serif;padding:3px 10px;border-radius:99px;background:var(--card);border:1px solid var(--line)}
 
@@ -151,3 +151,14 @@ nav ul a:hover{color:var(--ink);background:var(--card)}
 .links span{color:var(--mute);font-size:15px;overflow-wrap:anywhere}
 footer{padding:26px max(5vw,16px);border-top:1px solid var(--line);color:var(--mute);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 footer b{color:var(--ink)}
+
+/* project switcher */
+.ptabs{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 6px}
+.ptabs[hidden]{display:none}
+.ptabs button{min-height:40px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--mute);font:600 14px Inter,sans-serif;cursor:pointer}
+.ptabs button:hover{color:var(--ink)}
+.ptabs button[aria-pressed="true"]{border-color:var(--or);color:var(--ink);background:var(--or-soft)}
+#projTabs{margin-bottom:22px}
+.facts[hidden],#proofBox[hidden]{display:none}
+.pactions{margin-top:20px}
+.alt .btn:not(.pri){background:var(--bg)}
