@@ -4,7 +4,7 @@ Portfólio de **Leonardo Righeto**, Desenvolvedor Back-End Java · Spring Boot �
 
 🔗 **Acesse:** https://leorigheto-dev.vercel.app
 
-Site estático em HTML, CSS e JavaScript puro, sem build. Inclui um simulador interativo da arquitetura do [Agendador de Tarefas](https://github.com/leonardo-righeto/bff-agendador-tarefas), um terminal com comandos, um explorador da API e um inspetor de JWT.
+Site estático em HTML, CSS e JavaScript puro, sem build. Portfólio objetivo, focado em vagas de desenvolvedor back-end Java júnior ou estágio remoto. Inclui o diagrama interativo do projeto [Agendador de Tarefas](https://github.com/leonardo-righeto/bff-agendador-tarefas).
 
 Hospedado gratuitamente na Vercel.
 
@@ -13,7 +13,7 @@ Hospedado gratuitamente na Vercel.
 ```
 ├── index.html       # Página
 ├── css/style.css    # Estilos (identidade visual leorigheto.dev)
-├── js/main.js       # Interações: simulador, terminal, API, JWT, jornada
+├── js/main.js       # Diagrama interativo e conteúdo dinâmico
 └── assets/          # Logo e favicon
 ```
 

@@ -4,29 +4,26 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Leonardo Righeto portfólio</title>
-<meta name="claude:search" content="Portfólio pessoal de um desenvolvedor back-end Java com Spring Boot, na identidade visual leorigheto.dev. O visitante simula requisições num diagrama de microsserviços, digita comandos num terminal, explora endpoints, decodifica um token JWT de exemplo e percorre a linha do tempo da mudança de carreira. Visual escuro de editor de código com destaque laranja e logo de xícara de café feita de chaves.">
-<meta name="description" content="Leonardo Righeto, Desenvolvedor Back-End Java com Spring Boot, APIs REST e microsserviços. Do zero até a 1ª vaga em Java.">
+<meta name="claude:search" content="Portfólio objetivo de um desenvolvedor back-end Java em busca de vaga júnior ou estágio remoto. Mostra o resumo profissional, um projeto de microsserviços com diagrama interativo e simulação do fluxo, as habilidades com onde cada uma foi usada, a formação e o contato. Visual escuro de editor de código com destaque laranja.">
+<meta name="description" content="Leonardo Righeto, Desenvolvedor Back-End Java. Busca vaga júnior ou estágio, 100% remoto. Java 21, Spring Boot, APIs REST e microsserviços.">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<div id="prog"></div>
 
 <nav aria-label="Principal">
   <div class="wrap">
     <a class="logo" href="#inicio" aria-label="leorigheto.dev, início">
-      <img src="assets/logo.png" alt="" width="46" height="46">
-      <span><b>leorigheto<i>.dev</i></b><small>DO ZERO ATÉ A 1ª VAGA EM JAVA</small></span>
+      <img src="assets/logo.png" alt="" width="44" height="44">
+      <b>leorigheto<i>.dev</i></b>
     </a>
     <ul>
       <li><a href="#projeto">Projeto</a></li>
-      <li><a href="#api">API</a></li>
-      <li><a href="#jornada">Jornada</a></li>
-      <li><a href="#stack">Tecnologias</a></li>
-      <li><a href="#conteudo">Conteúdo</a></li>
+      <li><a href="#habilidades">Habilidades</a></li>
+      <li><a href="#formacao">Formação</a></li>
       <li><a class="btn pri sm" href="#contato">Contato</a></li>
     </ul>
   </div>
@@ -35,30 +32,30 @@
 <header class="hero band" id="inicio">
   <div class="wrap">
     <div>
-      <div class="status"><i></i>Disponível para vagas e freelas</div>
-      <p class="q">Procurando um dev back-end Java?</p>
+      <div class="status"><i></i>Disponível para vagas remotas</div>
+      <p class="q">Procurando um dev back-end Java júnior?</p>
       <h1>Leonardo Righeto</h1>
-      <p class="role">Desenvolvedor <span id="typed">Back-End Java</span><i class="cur"></i></p>
-      <p class="lead">Mudei de carreira aos 30 e escolhi Java para criar aplicações e APIs. Hoje construo APIs REST seguras e sistemas em microsserviços com Java 21 e Spring Boot.</p>
+      <p class="role">Desenvolvedor Back-End Java</p>
+      <p class="lead">Desenvolvo APIs REST e microsserviços com Java 21 e Spring Boot: autenticação com JWT, integração entre serviços, PostgreSQL, MongoDB e Docker. Vim de 4 anos e 11 meses como técnico de segurança do trabalho e trago disciplina com processos e atenção aos detalhes.</p>
+
+      <dl class="info">
+        <div><dt>Vaga</dt><dd>Júnior ou estágio</dd></div>
+        <div><dt>Modalidade</dt><dd>100% remoto</dd></div>
+        <div><dt>Formação</dt><dd>ADS · Faculdade Impacta</dd></div>
+        <div><dt>Local</dt><dd>Lençóis Paulista, SP</dd></div>
+      </dl>
+
       <div class="cta">
-        <a class="btn pri" href="#projeto">Ver o projeto</a>
-        <a class="btn" href="#contato">Falar comigo</a>
-      </div>
-      <div class="meta">
-        <span>Lençóis Paulista, SP</span>
-        <span>Análise e Desenvolvimento de Sistemas</span>
+        <a class="btn pri" href="https://www.linkedin.com/in/leonardo-righeto/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/leonardo-righeto" target="_blank" rel="noopener">GitHub</a>
+        <button class="btn" id="copyMail" type="button">Copiar e-mail</button>
       </div>
     </div>
 
-    <figure class="arch" aria-label="Simulador da arquitetura do Agendador de Tarefas">
+    <figure class="arch" aria-label="Arquitetura do projeto Agendador de Tarefas">
       <div class="arch-top">
-        <strong>Agendador de Tarefas ao vivo</strong>
-        <small>Simule, digite um comando ou toque em um serviço</small>
-      </div>
-      <div class="sims" role="group" aria-label="Simulações">
-        <button class="sim" type="button" data-sim="login"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5l9 5.5-9 5.5z" fill="currentColor"/></svg>Fazer login</button>
-        <button class="sim" type="button" data-sim="tarefa"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5l9 5.5-9 5.5z" fill="currentColor"/></svg>Criar tarefa</button>
-        <button class="sim" type="button" data-sim="cron"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5l9 5.5-9 5.5z" fill="currentColor"/></svg>Disparar lembretes</button>
+        <strong>Projeto principal: Agendador de Tarefas</strong>
+        <button class="sim" id="simBtn" type="button"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5l9 5.5-9 5.5z" fill="currentColor"/></svg>Ver o fluxo funcionando</button>
       </div>
       <svg id="diagram" viewBox="0 0 640 400" role="group" aria-label="Diagrama de microsserviços">
         <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#30363d"/></marker></defs>
@@ -118,59 +115,41 @@
         <circle id="pkt" r="6" cx="-20" cy="-20"/>
       </svg>
       <div class="term">
-        <header><i></i><i></i><i></i><span id="ptitle">leorigheto.dev — terminal</span></header>
+        <header><i></i><i></i><i></i><span id="ptitle">detalhes</span></header>
         <div id="out" aria-live="polite"></div>
-        <form id="cmdf" autocomplete="off"><label for="cmd">$</label><input id="cmd" name="cmd" spellcheck="false" placeholder="digite help" aria-label="Comando do terminal"></form>
-        <div class="hints" id="hints"></div>
       </div>
     </figure>
   </div>
 </header>
 
-<section class="band" id="projeto">
+<section class="band alt" id="projeto">
   <div class="wrap">
     <div class="head">
-      <p class="q">Como lembrar alguém de uma tarefa sem um sistema gigante?</p>
       <h2>Agendador de Tarefas</h2>
-      <p>Um sistema completo em microsserviços em que o usuário cadastra tarefas e recebe um lembrete por e-mail antes do horário. Fiz cada serviço do zero, com Java 21 e Spring Boot 4.</p>
+      <p>Sistema em microsserviços em que o usuário cadastra tarefas e recebe um lembrete por e-mail antes do horário. Desenvolvi os 4 serviços do zero.</p>
     </div>
 
     <div class="facts">
-      <div><b data-n="4">4</b><span>microsserviços independentes</span></div>
-      <div><b data-n="2">2</b><span>bancos: PostgreSQL e MongoDB</span></div>
-      <div><b data-n="31">31</b><span>endpoints REST no total</span></div>
-      <div><b data-n="5" data-s=" min">5 min</b><span>intervalo do agendamento de lembretes</span></div>
+      <div><b>4</b><span>microsserviços</span></div>
+      <div><b>31</b><span>endpoints REST</span></div>
+      <div><b>2</b><span>bancos: PostgreSQL e MongoDB</span></div>
+      <div><b>JWT</b><span>autenticação entre serviços</span></div>
     </div>
 
     <div class="split">
-      <div class="story">
-        <h3>O desafio</h3>
-        <p>Lembrar o usuário das tarefas no momento certo, sem um serviço gigante que faz tudo. Cada parte do sistema tem uma responsabilidade só, um banco próprio e conversa com as outras por HTTP.</p>
-        <h3>O que eu construí</h3>
-        <p>Um BFF como porta de entrada única, documentado com Swagger, que repassa as chamadas com OpenFeign. O serviço de usuários emite o token JWT, o de tarefas guarda os dados no MongoDB e o de notificação monta e envia o e-mail em HTML.</p>
-        <h3>Decisões técnicas</h3>
-        <p>O e-mail do usuário vem do próprio token, não do corpo da requisição. Os erros dos outros serviços são traduzidos por um <code>ErrorDecoder</code> do Feign. Cada tarefa guarda um status (<code>PENDENTE</code>, <code>NOTIFICADO</code>), para o mesmo lembrete nunca ser enviado duas vezes.</p>
+      <div>
+        <h3 class="sub">O que eu fiz</h3>
+        <ul class="list">
+          <li><b>API de usuários</b> com cadastro, login, Spring Security, senhas em BCrypt e emissão de token JWT.</li>
+          <li><b>API de tarefas</b> no MongoDB, que valida o token consultando o serviço de usuários via OpenFeign.</li>
+          <li><b>Serviço de notificação</b> que envia e-mails em HTML com Thymeleaf e Spring Mail.</li>
+          <li><b>BFF</b> como porta de entrada única, documentado com Swagger, e um agendamento com <code>@Scheduled</code> que dispara os lembretes a cada 5 minutos.</li>
+          <li><b>Docker Compose</b> para subir os serviços e os bancos, e <b>GitHub Actions</b> rodando o build a cada Pull Request.</li>
+        </ul>
       </div>
       <div>
-        <ol class="steps" id="steps" aria-label="Como funciona um lembrete">
-          <li class="open" tabindex="0"><div><b>Agendamento acorda</b><span>Um <code>@Scheduled</code> no BFF roda a cada 5 minutos, com a expressão cron <code>0 0/5 * * * ?</code>.</span></div></li>
-          <li tabindex="0"><div><b>Login técnico</b><span>O BFF faz login no serviço de Usuário com um usuário técnico e recebe um token JWT válido por 1 hora.</span></div></li>
-          <li tabindex="0"><div><b>Busca tarefas da próxima hora</b><span>Chama <code>GET /tarefas/eventos</code>, que consulta no MongoDB as tarefas com status <code>PENDENTE</code>.</span></div></li>
-          <li tabindex="0"><div><b>Envia o e-mail</b><span>O serviço de Notificação monta o HTML com Thymeleaf e envia por SMTP.</span></div></li>
-          <li tabindex="0"><div><b>Marca como notificado</b><span>Um <code>PATCH /tarefas</code> muda o status para <code>NOTIFICADO</code>, e o lembrete não sai de novo.</span></div></li>
-        </ol>
-      </div>
-    </div>
-
-    <div class="split" style="margin-top:clamp(32px,4vw,56px)">
-      <div class="story">
-        <h3>Leia o código comigo</h3>
-        <p style="margin:0">O coração dos lembretes: o BFF orquestra três serviços em poucas linhas. Toque em um passo para ver a linha correspondente.</p>
-        <div class="legend" id="legend"></div>
-      </div>
-      <div class="codebox">
-        <header><span>CronService.java</span><button class="copy" id="copyCode" type="button">Copiar</button></header>
-        <pre id="code"></pre>
+        <h3 class="sub">O que isso mostra para o seu time</h3>
+        <ul class="proof" id="proof"></ul>
       </div>
     </div>
 
@@ -178,104 +157,57 @@
   </div>
 </section>
 
-<section class="alt band" id="api">
+<section class="band" id="habilidades">
   <div class="wrap">
     <div class="head">
-      <p class="q">O que a API responde de verdade?</p>
-      <h2>Explore a API</h2>
-      <p>Escolha um serviço e um endpoint para ver um exemplo de requisição e de resposta.</p>
+      <h2>Habilidades</h2>
+      <p>Tudo o que está aqui aparece em código nos meus repositórios.</p>
     </div>
-    <div class="tabs" role="tablist" id="tabs"></div>
-    <div class="explorer">
-      <ul class="eps" id="eps"></ul>
-      <div class="ep-doc" id="epdoc" aria-live="polite"></div>
-    </div>
-
-    <div class="jwt">
-      <div>
-        <p class="q">O que tem dentro de um token?</p>
-        <h3>Inspetor de JWT</h3>
-        <p class="jwt-text">O serviço de Usuário devolve um token como este no login. Toque em cada parte para decodificar. O e-mail do usuário vem do campo <code>sub</code>, e é por isso que ninguém precisa mandar o e-mail no corpo da requisição.</p>
-      </div>
-      <div class="token">
-        <div class="parts" id="parts"></div>
-        <div class="ptabs" id="ptabs"></div>
-        <pre id="jwtOut"></pre>
-        <p id="jwtNote"></p>
-      </div>
-    </div>
-    <p class="note">Os dados nos exemplos são fictícios.</p>
-  </div>
-</section>
-
-<section class="band" id="jornada">
-  <div class="wrap">
-    <div class="head">
-      <p class="q">De técnico de segurança a dev Java?</p>
-      <h2>Minha jornada</h2>
-      <p>Mudei de carreira aos 30. Percorra a linha do tempo.</p>
-    </div>
-    <div class="track" id="track"><div id="trackFill"></div></div>
-    <div class="chapter" id="chapter" aria-live="polite">
-      <div id="chapterBody"></div>
-      <div class="navj"><button id="prevJ" type="button" aria-label="Anterior">‹</button><button id="nextJ" type="button" aria-label="Próximo">›</button></div>
-    </div>
-  </div>
-</section>
-
-<section class="alt band" id="stack">
-  <div class="wrap">
-    <div class="head">
-      <h2>Tecnologias que uso no dia a dia</h2>
-      <p>Cada uma aparece em código de verdade nos meus repositórios. Filtre por serviço para ver o que cada um usa.</p>
-    </div>
-    <div class="chips" id="chips" role="group" aria-label="Filtrar por serviço"></div>
     <div class="grid3" id="skills"></div>
   </div>
 </section>
 
-<section class="offer band" id="servicos">
+<section class="band alt" id="formacao">
   <div class="wrap">
     <div class="head">
-      <p class="q">Precisa de uma API sob medida?</p>
-      <h2>Como posso ajudar</h2>
-      <p>Para empresas que buscam um dev back-end júnior e para quem precisa de um back-end para o seu projeto.</p>
+      <h2>Formação e trajetória</h2>
     </div>
-    <div class="grid3" id="offer"></div>
-  </div>
-</section>
-
-<section class="alt band" id="conteudo">
-  <div class="wrap">
-    <div class="head">
-      <p class="q">Também explico Java para quem está começando</p>
-      <h2>No Instagram @leorigheto.dev</h2>
-      <p>Conceitos de Java e Spring explicados de forma direta, a minha jornada e os bastidores do que eu estudo.</p>
-    </div>
-    <div class="posts" id="posts"></div>
+    <ol class="timeline">
+      <li>
+        <span class="when">Em andamento · conclusão prevista em julho de 2028</span>
+        <h3>Análise e Desenvolvimento de Sistemas</h3>
+        <p>Faculdade Impacta</p>
+      </li>
+      <li>
+        <span class="when">Atual</span>
+        <h3>Desenvolvimento Back-End Java</h3>
+        <p>Estudo contínuo de Java, Spring Boot, microsserviços e APIs REST, aplicado no projeto Agendador de Tarefas. Também publico conteúdo sobre Java para iniciantes no Instagram <a href="https://www.instagram.com/leorigheto.dev/" target="_blank" rel="noopener">@leorigheto.dev</a>.</p>
+      </li>
+      <li>
+        <span class="when">4 anos e 11 meses</span>
+        <h3>Técnico de segurança do trabalho</h3>
+        <p>Antes de migrar para a programação. Daí vêm a disciplina para seguir processos e normas, o cuidado em prevenir falhas e o costume de documentar bem.</p>
+      </li>
+    </ol>
   </div>
 </section>
 
 <section class="closing band" id="contato">
   <div class="wrap">
-    <img class="big" src="assets/logo.png" alt="Logo leorigheto.dev: xícara de café formada por chaves de código" width="200" height="200">
-    <p class="name">leorigheto<i>.dev</i></p>
-    <p class="tag">DO ZERO ATÉ A 1ª VAGA EM JAVA</p>
-    <p class="cta-or">Tem uma vaga ou um projeto? Vamos construir isso juntos.</p>
-    <p class="white">Me chama no LinkedIn • Manda um e-mail • Segue no Instagram</p>
+    <img class="big" src="assets/logo.png" alt="Logo leorigheto.dev: xícara de café formada por chaves de código" width="160" height="160">
+    <p class="cta-or">Tem uma vaga júnior ou de estágio remota? Vamos conversar.</p>
+    <p class="white">Me chame pelo LinkedIn ou por e-mail.</p>
     <div class="links">
       <a href="https://www.linkedin.com/in/leonardo-righeto/" target="_blank" rel="noopener"><b>LinkedIn</b><span>linkedin.com/in/leonardo-righeto</span></a>
       <a href="mailto:leonardo.righeto@outlook.com.br"><b>E-mail</b><span>leonardo.righeto@outlook.com.br</span></a>
       <a href="https://github.com/leonardo-righeto" target="_blank" rel="noopener"><b>GitHub</b><span>github.com/leonardo-righeto</span></a>
-      <a href="https://www.instagram.com/leorigheto.dev/" target="_blank" rel="noopener"><b>Instagram</b><span>@leorigheto.dev</span></a>
     </div>
-    <button class="btn" id="copyMail" type="button">Copiar e-mail</button>
   </div>
 </section>
 
 <footer>
   <span>© 2026 <b>leorigheto<i>.dev</i></b></span>
-  <span>Java · Spring Boot · Microsserviços</span>
+  <span>Leonardo Righeto · Desenvolvedor Back-End Java</span>
 </footer>
 
 <script src="js/main.js"></script>
